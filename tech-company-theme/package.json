@@ -1,0 +1,21 @@
+{
+  "name": "tech-theme",
+  "version": "1.0.0",
+  "description": "A custom WordPress theme for a technology company.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'No tests specified'",
+    "build:css": "./node_modules/.bin/tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "build:js": "terser ./dist/js/main.js -o ./dist/js/main.min.js --compress --mangle",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "keywords": [],
+  "author": "Jules",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "terser": "^5.31.0"
+  }
+}
